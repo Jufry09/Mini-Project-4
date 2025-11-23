@@ -1,0 +1,27 @@
+
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore PyCharm project settings
+.idea/
+
+# Ignore Excel files (usually large)
+*.xlsx
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary files
+*.tmp
+*.log
